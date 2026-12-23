@@ -1,8 +1,4 @@
-# Igor Starikov / idlesign
-
-Rationalizer. Sleeping at nights.
-
-[Discover idle projects](https://idlesign.github.io/) · [Talks & slides](https://idlesign.github.io/idletalks/)
+[Discover idle projects](https://idlesign.github.io/) 
 
 ## Latest releases
 
